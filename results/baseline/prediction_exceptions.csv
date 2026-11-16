@@ -1,0 +1,9 @@
+category,filename,status,raw_response,explanation,evaluation_treatment
+Algorithm-Generated,82.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator
+Algorithm-Generated,90.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator
+Hand-Crafted,21.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator
+Hand-Crafted,29.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator
+Hand-Crafted,31.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator
+Hand-Crafted,4.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator
+Hand-Crafted,48.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator
+Hand-Crafted,5.json,No decisive error detected,,"Inference completed, but the step-by-step method did not identify a decisive error.",Counted as incorrect under the original evaluator

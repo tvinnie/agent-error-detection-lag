@@ -1,0 +1,4 @@
+category,total_traces,parsed_predictions,abstentions,correct_agent,correct_step,agent_accuracy,step_accuracy
+Algorithm-Generated,126,124,2,40,25,31.746031746031743,19.841269841269842
+Hand-Crafted,58,52,6,27,5,46.55172413793103,8.620689655172415
+Combined,184,176,8,67,30,36.41304347826087,16.304347826086957

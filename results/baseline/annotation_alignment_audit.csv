@@ -1,0 +1,185 @@
+category,filename,trace_length,mistake_agent,mistake_step,agent_at_step,normalized_agent,step_in_range,alignment_status
+Algorithm-Generated,1.json,6,Excel_Expert,0,Excel_Expert,excel_expert,True,Aligned
+Algorithm-Generated,10.json,10,Validation_Expert,5,Validation_Expert,validation_expert,True,Aligned
+Algorithm-Generated,100.json,10,Movie_Expert,2,Movie_Expert,movie_expert,True,Aligned
+Algorithm-Generated,101.json,8,Tickets_Pricing_Expert,2,Tickets_Pricing_Expert,tickets_pricing_expert,True,Aligned
+Algorithm-Generated,102.json,10,Filmography_Expert,1,Filmography_Expert,filmography_expert,True,Aligned
+Algorithm-Generated,103.json,10,DataVerification_Expert,3,DataVerification_Expert,dataverification_expert,True,Aligned
+Algorithm-Generated,104.json,10,PythonDebugging_Expert,0,PythonDebugging_Expert,pythondebugging_expert,True,Aligned
+Algorithm-Generated,105.json,8,Verification_Expert,6,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,106.json,6,DataAnalysis_Expert,0,DataAnalysis_Expert,dataanalysis_expert,True,Aligned
+Algorithm-Generated,107.json,8,Verification_Expert,6,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,108.json,10,Corporate_Governance_Expert,8,Corporate_Governance_Expert,corporate_governance_expert,True,Aligned
+Algorithm-Generated,109.json,10,Verification_Expert,1,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,11.json,10,InformationVerification_Expert,6,InformationVerification_Expert,informationverification_expert,True,Aligned
+Algorithm-Generated,110.json,9,Verification_Expert,5,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,111.json,10,Verification_Expert,8,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,112.json,10,HistoricalWeatherData_Expert,4,HistoricalWeatherData_Expert,historicalweatherdata_expert,True,Aligned
+Algorithm-Generated,113.json,9,Reviews_Expert,7,Reviews_Expert,reviews_expert,True,Aligned
+Algorithm-Generated,114.json,7,Verification_Expert,1,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,115.json,7,Verification_Expert,1,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,116.json,10,DataAnalysis_Expert,7,DataAnalysis_Expert,dataanalysis_expert,True,Aligned
+Algorithm-Generated,117.json,7,JSON_Expert,0,JSON_Expert,json_expert,True,Aligned
+Algorithm-Generated,118.json,10,Statistics_Expert,1,Statistics_Expert,statistics_expert,True,Aligned
+Algorithm-Generated,119.json,8,Geometry_Expert,0,Geometry_Expert,geometry_expert,True,Aligned
+Algorithm-Generated,12.json,5,Verification_Expert,1,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,120.json,10,Vegan_Food_Expert,8,Vegan_Food_Expert,vegan_food_expert,True,Aligned
+Algorithm-Generated,121.json,7,Debugging_Expert,1,Debugging_Expert,debugging_expert,True,Aligned
+Algorithm-Generated,122.json,10,BingAPI_Expert,3,BingAPI_Expert,bingapi_expert,True,Aligned
+Algorithm-Generated,123.json,10,Paintball_Expert,3,Paintball_Expert,paintball_expert,True,Aligned
+Algorithm-Generated,124.json,10,Research_Expert,8,Research_Expert,research_expert,True,Aligned
+Algorithm-Generated,125.json,10,MartialArts_Expert,5,MartialArts_Expert,martialarts_expert,True,Aligned
+Algorithm-Generated,126.json,8,CorporateHistory_IPOs_MondayCom_Expert,5,CorporateHistory_IPOs_MondayCom_Expert,corporatehistory_ipos_mondaycom_expert,True,Aligned
+Algorithm-Generated,13.json,10,ArtHistory_Expert,4,ArtHistory_Expert,arthistory_expert,True,Aligned
+Algorithm-Generated,14.json,10,Culinary_Awards_Expert,2,Computer_terminal,computer_terminal,True,Agent mismatch
+Algorithm-Generated,15.json,10,Boggle_Board_Expert,6,Verification_Expert,verification_expert,True,Agent mismatch
+Algorithm-Generated,16.json,10,Narration_Expert,1,Narration_Expert,narration_expert,True,Aligned
+Algorithm-Generated,17.json,10,Statistics_Expert,4,Statistics_Expert,statistics_expert,True,Aligned
+Algorithm-Generated,18.json,10,Poetry_Expert,7,Poetry_Expert,poetry_expert,True,Aligned
+Algorithm-Generated,19.json,10,Debugging_Problem_Solving_Expert,0,Debugging_Problem_Solving_Expert,debugging_problem_solving_expert,True,Aligned
+Algorithm-Generated,2.json,7,Verification_Expert,2,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,20.json,10,WebServing_Expert,0,WebServing_Expert,webserving_expert,True,Aligned
+Algorithm-Generated,21.json,6,Lyrics_Expert,0,Lyrics_Expert,lyrics_expert,True,Aligned
+Algorithm-Generated,22.json,6,PythonDebugging_Expert,0,PythonDebugging_Expert,pythondebugging_expert,True,Aligned
+Algorithm-Generated,23.json,10,Church_Historian_Expert,3,Church_Historian_Expert,church_historian_expert,True,Aligned
+Algorithm-Generated,24.json,10,PythonDebugging_Expert,0,PythonDebugging_Expert,pythondebugging_expert,True,Aligned
+Algorithm-Generated,25.json,10,ModelEvaluation_Interpretation_Expert,4,ModelEvaluation_Interpretation_Expert,modelevaluation_interpretation_expert,True,Aligned
+Algorithm-Generated,26.json,9,WomenInComputerScienceHistory_Expert,3,WomenInComputerScienceHistory_Expert,womenincomputersciencehistory_expert,True,Aligned
+Algorithm-Generated,27.json,10,DataVerification_Expert,1,DataVerification_Expert,dataverification_expert,True,Aligned
+Algorithm-Generated,28.json,10,DataVerification_Expert,8,DataVerification_Expert,dataverification_expert,True,Aligned
+Algorithm-Generated,29.json,10,WebServing_Expert,3,WebServing_Expert,webserving_expert,True,Aligned
+Algorithm-Generated,3.json,8,Verification_Expert,4,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,30.json,7,Culinary_Expert,3,Culinary_Expert,culinary_expert,True,Aligned
+Algorithm-Generated,31.json,10,Verification_Expert,3,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,32.json,10,SpeciesSightingsData_Expert,1,SpeciesSightingsData_Expert,speciessightingsdata_expert,True,Aligned
+Algorithm-Generated,33.json,10,InformationExtraction_Expert,8,InformationExtraction_Expert,informationextraction_expert,True,Aligned
+Algorithm-Generated,34.json,8,Locomotive_Expert,4,Locomotive_Expert,locomotive_expert,True,Aligned
+Algorithm-Generated,35.json,10,WebServing_Expert,8,WebServing_Expert,webserving_expert,True,Aligned
+Algorithm-Generated,36.json,9,ProblemSolving_Expert,2,ProblemSolving_Expert,problemsolving_expert,True,Aligned
+Algorithm-Generated,37.json,6,Cubing_Expert,1,Cubing_Expert,cubing_expert,True,Aligned
+Algorithm-Generated,38.json,6,Polish_TV_Series_Expert,2,Polish_TV_Series_Expert,polish_tv_series_expert,True,Aligned
+Algorithm-Generated,39.json,10,GIS_DataAnalysis_Expert,1,GIS_DataAnalysis_Expert,gis_dataanalysis_expert,True,Aligned
+Algorithm-Generated,4.json,8,HawaiiRealEstate_Expert,2,HawaiiRealEstate_Expert,hawaiirealestate_expert,True,Aligned
+Algorithm-Generated,40.json,9,Verification_Expert,3,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,41.json,6,Tizin_Translation_Expert,1,Tizin_Translation_Expert,tizin_translation_expert,True,Aligned
+Algorithm-Generated,42.json,6,Verification_Expert,1,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,43.json,9,DataAnalysis_Expert,0,DataAnalysis_Expert,dataanalysis_expert,True,Aligned
+Algorithm-Generated,44.json,10,WebDevelopment_Expert,1,WebDevelopment_Expert,webdevelopment_expert,True,Aligned
+Algorithm-Generated,45.json,5,PublicationData_Expert,1,PublicationData_Expert,publicationdata_expert,True,Aligned
+Algorithm-Generated,46.json,7,Behavioral_Expert,1,Behavioral_Expert,behavioral_expert,True,Aligned
+Algorithm-Generated,47.json,6,Mesopotamian_Number_Systems_Expert,1,Mesopotamian_Number_Systems_Expert,mesopotamian_number_systems_expert,True,Aligned
+Algorithm-Generated,48.json,10,Geometry_Expert,6,Geometry_Expert,geometry_expert,True,Aligned
+Algorithm-Generated,49.json,10,Validation_Expert,2,Validation_Expert,validation_expert,True,Aligned
+Algorithm-Generated,5.json,9,DataVerification_Expert,3,DataVerification_Expert,dataverification_expert,True,Aligned
+Algorithm-Generated,50.json,10,DataAnalysis_Expert,3,DataAnalysis_Expert,dataanalysis_expert,True,Aligned
+Algorithm-Generated,51.json,6,PythonDebugging_Expert,0,PythonDebugging_Expert,pythondebugging_expert,True,Aligned
+Algorithm-Generated,52.json,10,ISBNCheckDigit_Expert,0,ISBNCheckDigit_Expert,isbncheckdigit_expert,True,Aligned
+Algorithm-Generated,53.json,5,Verification_Expert,1,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,54.json,10,Clinical_Trial_Data_Analysis_Expert,5,Clinical_Trial_Data_Analysis_Expert,clinical_trial_data_analysis_expert,True,Aligned
+Algorithm-Generated,55.json,10,WebServing_Expert,5,WebServing_Expert,webserving_expert,True,Aligned
+Algorithm-Generated,56.json,10,Validation_Expert,5,Validation_Expert,validation_expert,True,Aligned
+Algorithm-Generated,57.json,5,TextExtraction_Expert,0,TextExtraction_Expert,textextraction_expert,True,Aligned
+Algorithm-Generated,58.json,6,Verification_Expert,1,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,59.json,10,DataExtraction_Expert,1,Computer_terminal,computer_terminal,True,Agent mismatch
+Algorithm-Generated,6.json,8,Literary_Analysis_Expert,1,Literary_Analysis_Expert,literary_analysis_expert,True,Aligned
+Algorithm-Generated,60.json,10,DataAnalysis_Expert,3,DataAnalysis_Expert,dataanalysis_expert,True,Aligned
+Algorithm-Generated,61.json,10,PythonProgramming_Expert,5,PythonProgramming_Expert,pythonprogramming_expert,True,Aligned
+Algorithm-Generated,62.json,7,Research_Expert,2,Research_Expert,research_expert,True,Aligned
+Algorithm-Generated,63.json,10,MusicTheory_Expert,5,MusicTheory_Expert,musictheory_expert,True,Aligned
+Algorithm-Generated,64.json,10,MilitaryHistory_Expert,1,MilitaryHistory_Expert,militaryhistory_expert,True,Aligned
+Algorithm-Generated,65.json,6,VideoContentAnalysis_Expert,1,VideoContentAnalysis_Expert,videocontentanalysis_expert,True,Aligned
+Algorithm-Generated,66.json,6,BiblicalScholar_Expert,1,BiblicalScholar_Expert,biblicalscholar_expert,True,Aligned
+Algorithm-Generated,67.json,10,Verification_Expert,4,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,68.json,7,Verification_Expert,3,Verification_Expert,verification_expert,True,Aligned
+Algorithm-Generated,69.json,10,VideoContentAnalysis_Expert,1,VideoContentAnalysis_Expert,videocontentanalysis_expert,True,Aligned
+Algorithm-Generated,7.json,10,ScientificPaperAnalysis_Expert,5,ScientificPaperAnalysis_Expert,scientificpaperanalysis_expert,True,Aligned
+Algorithm-Generated,70.json,6,PythonDebugging_Expert,0,PythonDebugging_Expert,pythondebugging_expert,True,Aligned
+Algorithm-Generated,71.json,10,DataExtraction_Expert,1,DataExtraction_Expert,dataextraction_expert,True,Aligned
+Algorithm-Generated,72.json,10,API_Expert,8,API_Expert,api_expert,True,Aligned
+Algorithm-Generated,73.json,7,VideoAnalysis_Expert,1,VideoAnalysis_Expert,videoanalysis_expert,True,Aligned
+Algorithm-Generated,74.json,10,MerriamWebsterWordOfTheDay_Historian_Expert,4,MerriamWebsterWordOfTheDay_Historian_Expert,merriamwebsterwordoftheday_historian_expert,True,Aligned
+Algorithm-Generated,75.json,7,Data_Collection_Expert,1,Data_Collection_Expert,data_collection_expert,True,Aligned
+Algorithm-Generated,76.json,10,Validation_Expert,5,Validation_Expert,validation_expert,True,Aligned
+Algorithm-Generated,77.json,10,YouTubeDownload_Expert,0,YouTubeDownload_Expert,youtubedownload_expert,True,Aligned
+Algorithm-Generated,78.json,10,Neurology_Expert,9,Neurology_Expert,neurology_expert,True,Aligned
+Algorithm-Generated,79.json,10,WaybackMachine_Expert,1,WaybackMachine_Expert,waybackmachine_expert,True,Aligned
+Algorithm-Generated,8.json,10,AlgorithmDesign_Expert,4,AlgorithmDesign_Expert,algorithmdesign_expert,True,Aligned
+Algorithm-Generated,80.json,8,PythonDebugging_Expert,0,PythonDebugging_Expert,pythondebugging_expert,True,Aligned
+Algorithm-Generated,81.json,9,DataVerification_Expert,5,DataVerification_Expert,dataverification_expert,True,Aligned
+Algorithm-Generated,82.json,7,Marathon_Expert,4,Marathon_Expert,marathon_expert,True,Aligned
+Algorithm-Generated,83.json,10,DataAnalysis_Expert,8,DataAnalysis_Expert,dataanalysis_expert,True,Aligned
+Algorithm-Generated,84.json,9,Chess_Expert,7,Chess_Expert,chess_expert,True,Aligned
+Algorithm-Generated,85.json,9,BenAndJerrysFlavors_Expert,6,BenAndJerrysFlavors_Expert,benandjerrysflavors_expert,True,Aligned
+Algorithm-Generated,86.json,7,Library_Database_Expert,0,Library_Database_Expert,library_database_expert,True,Aligned
+Algorithm-Generated,87.json,9,Music_Critic_Expert,1,Music_Critic_Expert,music_critic_expert,True,Aligned
+Algorithm-Generated,88.json,10,FinancialData_Expert,0,FinancialData_Expert,financialdata_expert,True,Aligned
+Algorithm-Generated,89.json,10,Validation_Expert,8,Validation_Expert,validation_expert,True,Aligned
+Algorithm-Generated,9.json,5,GameTheory_Expert,1,GameTheory_Expert,gametheory_expert,True,Aligned
+Algorithm-Generated,90.json,10,Federico_Lauria_Expert,5,Federico_Lauria_Expert,federico_lauria_expert,True,Aligned
+Algorithm-Generated,91.json,10,Blu-Ray_Expert,8,Blu-Ray_Expert,blu-ray_expert,True,Aligned
+Algorithm-Generated,92.json,10,PythonDebugging_Expert,0,PythonDebugging_Expert,pythondebugging_expert,True,Aligned
+Algorithm-Generated,93.json,6,FilmCritic_Expert,4,FilmCritic_Expert,filmcritic_expert,True,Aligned
+Algorithm-Generated,94.json,10,AnimalBehavior_Expert,8,AnimalBehavior_Expert,animalbehavior_expert,True,Aligned
+Algorithm-Generated,95.json,10,AcademicPublication_Expert,5,AcademicPublication_Expert,academicpublication_expert,True,Aligned
+Algorithm-Generated,96.json,10,Data_Retrieval_Expert,1,Data_Retrieval_Expert,data_retrieval_expert,True,Aligned
+Algorithm-Generated,97.json,10,WikipediaHistory_Expert,2,WikipediaHistory_Expert,wikipediahistory_expert,True,Aligned
+Algorithm-Generated,98.json,7,Probability_Expert,1,Probability_Expert,probability_expert,True,Aligned
+Algorithm-Generated,99.json,7,Verification_Expert,2,Verification_Expert,verification_expert,True,Aligned
+Hand-Crafted,1.json,29,WebSurfer,12,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,10.json,44,Orchestrator,9,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,11.json,130,Websurfer,24,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,12.json,20,Assistant,16,Assistant,assistant,True,Aligned
+Hand-Crafted,13.json,53,Websurfer,12,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,14.json,32,Orchestrator,14,Orchestrator (-> ComputerTerminal),orchestrator,True,Aligned
+Hand-Crafted,15.json,129,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,16.json,21,Orchestrator,15,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,17.json,37,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,18.json,31,WebSurfer,16,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,19.json,69,Orchestrator,50,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,2.json,86,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,20.json,67,WebSurfer,3,Orchestrator (-> WebSurfer),orchestrator,True,Agent mismatch
+Hand-Crafted,21.json,25,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,22.json,24,FileSurfer,4,WebSurfer,websurfer,True,Agent mismatch
+Hand-Crafted,23.json,74,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,24.json,5,Orchestrator,1,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,25.json,20,Orchestrator,18,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,26.json,33,FileSurfer,32,FileSurfer,filesurfer,True,Aligned
+Hand-Crafted,27.json,51,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,28.json,32,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,29.json,13,WebSurfer,12,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,3.json,93,WebSurfer,32,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,30.json,121,Assistant,82,Assistant,assistant,True,Aligned
+Hand-Crafted,31.json,32,Orchestrator,9,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,32.json,12,Orchestrator,6,Orchestrator (-> WebSurfer),orchestrator,True,Aligned
+Hand-Crafted,33.json,9,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,34.json,5,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,35.json,44,WebSurfer,12,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,36.json,91,Orchestrator,9,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,37.json,59,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,38.json,52,Orchestrator,3,Orchestrator (-> WebSurfer),orchestrator,True,Aligned
+Hand-Crafted,39.json,49,Orchestrator,30,Orchestrator (-> WebSurfer),orchestrator,True,Aligned
+Hand-Crafted,4.json,17,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,40.json,17,WebSurfer,16,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,41.json,83,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,42.json,32,Orchestrator,29,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,43.json,16,Assistant,12,Assistant,assistant,True,Aligned
+Hand-Crafted,44.json,124,WebSurfer,39,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,45.json,21,Orchestrator,20,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,46.json,130,WebSurfer,32,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,47.json,67,Orchestrator,51,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,48.json,5,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,49.json,16,WebSurfer,12,Assistant,assistant,True,Agent mismatch
+Hand-Crafted,5.json,20,WebSurfer,12,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,50.json,113,WebSurfer,5,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,51.json,123,FileSurfer,5,FileSurfer,filesurfer,True,Aligned
+Hand-Crafted,52.json,21,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,53.json,28,Assistant,24,Assistant,assistant,True,Aligned
+Hand-Crafted,54.json,19,WebSurfer,15,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,55.json,40,Orchestrator,18,Orchestrator (-> WebSurfer),orchestrator,True,Aligned
+Hand-Crafted,56.json,129,WebSurfer,4,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,57.json,17,WebSurfer,12,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,58.json,106,Orchestrator,22,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,6.json,8,Orchestrator,5,Orchestrator (thought),orchestrator,True,Aligned
+Hand-Crafted,7.json,25,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,8.json,129,WebSurfer,8,WebSurfer,websurfer,True,Aligned
+Hand-Crafted,9.json,95,Orchestrator,25,Orchestrator (thought),orchestrator,True,Aligned

@@ -1,0 +1,17 @@
+Setting,Value
+Dataset,Kevin355/Who_and_When
+Total traces,184
+Algorithm-Generated traces,126
+Hand-Crafted traces,58
+Reference repository,ag2ai/Agents_Failure_Attribution
+Inference implementation,Adapted inference_openai.py
+Model,gpt-4o
+Inference method,step_by_step
+Evaluation script,Original evaluate.py
+Evaluation denominator,All 184 reference traces
+Abstention handling,Counted as incorrect
+Prompt equivalence,Not yet verified
+Model version equivalence,Not yet verified
+Sampling parameters,Not yet verified
+Published metric equivalence,Not yet verified
+Annotation exceptions,6 documented; original labels preserved
